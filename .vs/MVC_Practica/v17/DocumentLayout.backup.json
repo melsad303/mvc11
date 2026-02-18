@@ -1,0 +1,108 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Elshadgm\\Desktop\\MVC10\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Elshadgm\\AppData\\Local\\Temp\\szloctwe..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31E92498-F7B5-433C-B1C5-0BF950311FE3}|MVC_Practica\\MVC_Practica.csproj|c:\\users\\elshadgm\\desktop\\mvc10\\mvc_practica\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31E92498-F7B5-433C-B1C5-0BF950311FE3}|MVC_Practica\\MVC_Practica.csproj|solutionrelative:mvc_practica\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31E92498-F7B5-433C-B1C5-0BF950311FE3}|MVC_Practica\\MVC_Practica.csproj|c:\\users\\elshadgm\\desktop\\mvc10\\mvc_practica\\viewcomponents\\headerviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31E92498-F7B5-433C-B1C5-0BF950311FE3}|MVC_Practica\\MVC_Practica.csproj|solutionrelative:mvc_practica\\viewcomponents\\headerviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31E92498-F7B5-433C-B1C5-0BF950311FE3}|MVC_Practica\\MVC_Practica.csproj|c:\\users\\elshadgm\\desktop\\mvc10\\mvc_practica\\views\\shared\\components\\header\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{31E92498-F7B5-433C-B1C5-0BF950311FE3}|MVC_Practica\\MVC_Practica.csproj|solutionrelative:mvc_practica\\views\\shared\\components\\header\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31E92498-F7B5-433C-B1C5-0BF950311FE3}|MVC_Practica\\MVC_Practica.csproj|c:\\users\\elshadgm\\desktop\\mvc10\\mvc_practica\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{31E92498-F7B5-433C-B1C5-0BF950311FE3}|MVC_Practica\\MVC_Practica.csproj|solutionrelative:mvc_practica\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Elshadgm\\AppData\\Local\\Temp\\szloctwe..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Elshadgm\\AppData\\Local\\Temp\\szloctwe..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|ResultFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SQLQuery1.sql ",
+              "DocumentMoniker": "C:\\Users\\Elshadgm\\AppData\\Local\\Temp\\szloctwe..sql",
+              "RelativeDocumentMoniker": "..\\..\\AppData\\Local\\Temp\\szloctwe..sql",
+              "ToolTip": "SQLQuery1.sql *",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-18T14:40:33.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HeaderViewComponent.cs",
+              "DocumentMoniker": "C:\\Users\\Elshadgm\\Desktop\\MVC10\\MVC_Practica\\ViewComponents\\HeaderViewComponent.cs",
+              "RelativeDocumentMoniker": "MVC_Practica\\ViewComponents\\HeaderViewComponent.cs",
+              "ToolTip": "C:\\Users\\Elshadgm\\Desktop\\MVC10\\MVC_Practica\\ViewComponents\\HeaderViewComponent.cs",
+              "RelativeToolTip": "MVC_Practica\\ViewComponents\\HeaderViewComponent.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T13:23:45.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elshadgm\\Desktop\\MVC10\\MVC_Practica\\Views\\Shared\\Components\\Header\\Default.cshtml",
+              "RelativeDocumentMoniker": "MVC_Practica\\Views\\Shared\\Components\\Header\\Default.cshtml",
+              "ToolTip": "C:\\Users\\Elshadgm\\Desktop\\MVC10\\MVC_Practica\\Views\\Shared\\Components\\Header\\Default.cshtml",
+              "RelativeToolTip": "MVC_Practica\\Views\\Shared\\Components\\Header\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-18T13:17:09.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Elshadgm\\Desktop\\MVC10\\MVC_Practica\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "MVC_Practica\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Elshadgm\\Desktop\\MVC10\\MVC_Practica\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "MVC_Practica\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-18T13:13:30.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Elshadgm\\Desktop\\MVC10\\MVC_Practica\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "MVC_Practica\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Elshadgm\\Desktop\\MVC10\\MVC_Practica\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "MVC_Practica\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAmwHkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T16:37:05.586Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
